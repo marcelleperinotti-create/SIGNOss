@@ -1,202 +1,103 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Os 12 Signos do Zodíaco</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+# ✨ Os 12 Signos do Zodíaco
 
-        body {
-            background-color: #000000;
-            color: #ffffff;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.8;
-            padding: 40px 20px;
-            max-width: 900px;
-            margin: 0 auto;
-        }
+Projeto com informações, curiosidades e segredos ocultos sobre os 12 signos do zodíaco, organizados por elemento.
 
-        h1 {
-            text-align: center;
-            font-size: 2.8rem;
-            margin-bottom: 15px;
-            color: #ffd700;
-            text-shadow: 0 0 15px #ffd700;
-        }
+---
 
-        .intro {
-            text-align: center;
-            font-size: 1.2rem;
-            margin-bottom: 50px;
-            color: #cccccc;
-        }
+## 🔥 Fogo — Os Impulsivos e Cheios de Energia
 
-        h2 {
-            text-align: center;
-            font-size: 1.8rem;
-            margin: 50px 0 30px;
-            padding-bottom: 10px;
-            border-bottom: 2px solid;
-        }
+### ♈ Áries (21/03 a 20/04)
+- **Amor:** Conquista rápida, paixão intensa e caçador nato.
+- **Trabalho:** Líder natural, competitivo e focado em iniciar projetos.
+- **Dinheiro:** Gasta por impulso, mas recupera o dinheiro rápido.
+- **Saúde:** Muita energia; precisa de esportes de impacto.
+- 🔮 **O Segredo Oculto:** Por trás da casca de durão e da fama de briguento, Áries esconde uma carência quase infantil. Eles têm um medo profundo de serem rejeitados ou esquecidos por quem amam.
 
-        h2.fogo { color: #ff6b35; border-color: #ff6b35; }
-        h2.terra { color: #4ade80; border-color: #4ade80; }
-        h2.ar { color: #60a5fa; border-color: #60a5fa; }
-        h2.agua { color: #a78bfa; border-color: #a78bfa; }
+### ♌ Leão (23/07 a 22/08)
+- **Amor:** Orgulhoso, apaixonado e exige ser muito valorizado.
+- **Trabalho:** Brilha em cargos de chefia, criativo e motivador.
+- **Dinheiro:** Ama o luxo, conforto e gasta para impressionar.
+- **Saúde:** Muita vitalidade; deve cuidar da postura e coração.
+- 🔮 **O Segredo Oculto:** O rei do zodíaco é assombrado pela autocrítica. Leão sofre em segredo com a síndrome do impostor e precisa constantemente de validação externa para silenciar a própria insegurança.
 
-        h3 {
-            text-align: center;
-            font-size: 1.4rem;
-            margin: 35px 0 15px;
-            color: #ffd700;
-        }
+### ♐ Sagitário (22/11 a 21/12)
+- **Amor:** Valoriza a liberdade e quer um parceiro de aventuras.
+- **Trabalho:** Visionário, otimista e adora desafios internacionais.
+- **Dinheiro:** Gastador, prefere acumular memórias a bens materiais.
+- **Saúde:** Ama atividades ao ar livre e contato com a natureza.
+- 🔮 **O Segredo Oculto:** O "palhaço" do zodíaco esconde uma alma profundamente filosófica e solitária. Sagitário foge de conversas pesadas porque tem medo de se afogar na própria melancolia, preferindo focar na positividade.
 
-        .signo-img {
-            display: block;
-            max-width: 120px;
-            margin: 0 auto 15px;
-            border-radius: 50%;
-            border: 3px solid #ffd700;
-            box-shadow: 0 0 15px #ffd700;
-        }
+---
 
-        p {
-            text-align: center;
-            margin: 8px 0;
-            font-size: 1rem;
-        }
+## 🌍 Terra — Os Práticos e Realistas
 
-        p strong {
-            color: #ffd700;
-        }
+### ♉ Touro (20/04 a 20/05)
+- **Amor:** Busca estabilidade, fidelidade e muito carinho físico.
+- **Trabalho:** Produtivo, determinado e busca excelente retorno financeiro.
+- **Dinheiro:** Poupador, investe com segurança e ama estabilidade.
+- **Saúde:** Tendência à preguiça; precisa cuidar da alimentação.
+- 🔮 **O Segredo Oculto:** Touro não é só apegado a bens materiais. Eles são acumuladores de memórias e sentimentos. Ralaram tanto para construir sua estabilidade que qualquer mudança brusca ativa um pânico secreto de perder o controle.
 
-        .segredo {
-            margin-top: 12px;
-            padding: 15px;
-            background-color: #1a1a1a;
-            border-radius: 10px;
-            border-left: 3px solid #ffd700;
-            font-style: italic;
-        }
-    </style>
-</head>
-<body>
+### ♍ Virgem (23/08 a 22/09)
+- **Amor:** Demonstra afeto ajudando e cuidando do dia a dia.
+- **Trabalho:** Extremamente organizado, analítico e focado na perfeição.
+- **Dinheiro:** Controlado, anota cada centavo e odeia desperdício.
+- **Saúde:** Somatiza o estresse no intestino; focado em rotinas saudáveis.
+- 🔮 **O Segredo Oculto:** A mente de Virgem nunca desliga. Eles criam cenários catastróficos na cabeça e sofrem por problemas que nem existem ainda. Por trás do controle, há um caos mental constante.
 
-    <h1>✨ Os 12 Signos do Zodíaco ✨</h1>
-    <p class="intro">Descubra as curiosidades sobre os 12 signos do zodíaco:</p>
+### ♑ Capricórnio (22/12 a 19/01)
+- **Amor:** Reservado no início, mas constrói relações duradouras.
+- **Trabalho:** O mais focado, ambicioso, disciplinado e persistente.
+- **Dinheiro:** Mestre das finanças, focado em acumular patrimônio sólido.
+- **Saúde:** Ossos e articulações fortes; precisa aprender a relaxar.
+- 🔮 **O Segredo Oculto:** Capricórnio nasce "velho" e rejuvenesce com a idade. Quando finalmente alcançam a estabilidade financeira e profissional que tanto buscam, eles se tornam as pessoas mais festeiras e divertidas do grupo.
 
-    <!-- ELEMENTO FOGO -->
-    <h2 class="fogo">🔥 Fogo: Os Impulsivos e Cheios de Energia</h2>
+---
 
-    <h3>♈ Áries (21/03 a 20/04)</h3>
-    <img src="https://picsum.photos/id/237/200/200" alt="Áries" class="signo-img">
-    <p><strong>Amor:</strong> Conquista rápida, paixão intensa e caçador nato.</p>
-    <p><strong>Trabalho:</strong> Líder natural, competitivo e focado em iniciar projetos.</p>
-    <p><strong>Dinheiro:</strong> Gasta por impulso, mas recupera o dinheiro rápido.</p>
-    <p><strong>Saúde:</strong> Muita energia; precisa de esportes de impacto.</p>
-    <p class="segredo"><strong>🔮 O Segredo Oculto:</strong> Por trás da casca de durão e da fama de briguento, Áries esconde uma carência quase infantil. Eles têm um medo profundo de serem rejeitados ou esquecidos por quem amam.</p>
+## 💨 Ar — Os Comunicativos e Intelectuais
 
-    <h3>♌ Leão (23/07 a 22/08)</h3>
-    <img src="https://picsum.photos/id/1074/200/200" alt="Leão" class="signo-img">
-    <p><strong>Amor:</strong> Orgulhoso, apaixonado e exige ser muito valorizado.</p>
-    <p><strong>Trabalho:</strong> Brilha em cargos de chefia, criativo e motivador.</p>
-    <p><strong>Dinheiro:</strong> Ama o luxo, conforto e gasta para impressionar.</p>
-    <p><strong>Saúde:</strong> Muita vitalidade; deve cuidar da postura e coração.</p>
-    <p class="segredo"><strong>🔮 O Segredo Oculto:</strong> O rei do zodíaco é assombrado pela autocrítica. Leão sofre em segredo com a síndrome do impostor e precisa constantemente de validação externa para silenciar a própria insegurança.</p>
+### ♊ Gêmeos (21/05 a 20/06)
+- **Amor:** Precisa de diálogo, mente aberta e zero rotina.
+- **Trabalho:** Multitarefa, ótimo vendedor e mestre na comunicação.
+- **Dinheiro:** Desapegado, gasta com cursos, livros e viagens.
+- **Saúde:** Mente acelerada; precisa de hobbies que acalmem.
+- 🔮 **O Segredo Oculto:** A famosa "dupla personalidade" de Gêmeos é, na verdade, uma armadura. Eles usam o humor e a conversa fiada para esconder quando estão profundamente tristes ou magoados, pois detestam parecer vulneráveis.
 
-    <h3>♐ Sagitário (22/11 a 21/12)</h3>
-    <img src="https://picsum.photos/id/1036/200/200" alt="Sagitário" class="signo-img">
-    <p><strong>Amor:</strong> Valoriza a liberdade e quer um parceiro de aventuras.</p>
-    <p><strong>Trabalho:</strong> Visionário, otimista e adora desafios internacionais.</p>
-    <p><strong>Dinheiro:</strong> Gastador, prefere acumular memórias a bens materiais.</p>
-    <p><strong>Saúde:</strong> Ama atividades ao ar livre e contato com a natureza.</p>
-    <p class="segredo"><strong>🔮 O Segredo Oculto:</strong> O "palhaço" do zodíaco esconde uma alma profundamente filosófica e solitária. Sagitário foge de conversas pesadas porque tem medo de se afogar na própria melancolia, preferindo focar na positividade.</p>
+### ♎ Libra (23/09 a 22/10)
+- **Amor:** Parceiro ideal, evita brigas e busca a harmonia.
+- **Trabalho:** Ótimo mediador, diplomático e trabalha bem em equipe.
+- **Dinheiro:** Gasta com estética, beleza e experiências sociais.
+- **Saúde:** Precisa de equilíbrio mental; bom com dança e yoga.
+- 🔮 **O Segredo Oculto:** Para evitar conflitos, Libra engole tanto sapo que acumula uma agressividade passiva perigosa. Quando eles finalmente cansam de ser bonzinhos, cortam pessoas da vida de forma fria e definitiva.
 
-    <!-- ELEMENTO TERRA -->
-    <h2 class="terra">🌍 Terra: Os Práticos e Realistas</h2>
+### ♒ Aquário (20/01 a 18/02)
+- **Amor:** Amizade vem antes do amor; odeia cobranças.
+- **Trabalho:** Inovador, tecnológico e focado em causas coletivas.
+- **Dinheiro:** Desapegado do dinheiro, mas investe em ideias inovadoras.
+- **Saúde:** Circulação sensível; beneficia-se de exercícios modernos.
+- 🔮 **O Segredo Oculto:** Taxados de "frios" e "sem coração", os aquarianos sentem tudo com muita intensidade. Eles apenas usam a racionalidade para processar as emoções, pois têm medo de perder a independência se forem dominados pelo sentimento.
 
-    <h3>♉ Touro (20/04 a 20/05)</h3>
-    <img src="https://picsum.photos/id/1025/200/200" alt="Touro" class="signo-img">
-    <p><strong>Amor:</strong> Busca estabilidade, fidelidade e muito carinho físico.</p>
-    <p><strong>Trabalho:</strong> Produtivo, determinado e busca excelente retorno financeiro.</p>
-    <p><strong>Dinheiro:</strong> Poupador, investe com segurança e ama estabilidade.</p>
-    <p><strong>Saúde:</strong> Tendência à preguiça; precisa cuidar da alimentação.</p>
-    <p class="segredo"><strong>🔮 O Segredo Oculto:</strong> Touro não é só apegado a bens materiais. Eles são acumuladores de memórias e sentimentos. Ralaram tanto para construir sua estabilidade que qualquer mudança brusca ativa um pânico secreto de perder o controle.</p>
+---
 
-    <h3>♍ Virgem (23/08 a 22/09)</h3>
-    <img src="https://picsum.photos/id/1062/200/200" alt="Virgem" class="signo-img">
-    <p><strong>Amor:</strong> Demonstra afeto ajudando e cuidando do dia a dia.</p>
-    <p><strong>Trabalho:</strong> Extremamente organizado, analítico e focado na perfeição.</p>
-    <p><strong>Dinheiro:</strong> Controlado, anota cada centavo e odeia desperdício.</p>
-    <p><strong>Saúde:</strong> Somatiza o estresse no intestino; focado em rotinas saudáveis.</p>
-    <p class="segredo"><strong>🔮 O Segredo Oculto:</strong> A mente de Virgem nunca desliga. Eles criam cenários catastróficos na cabeça e sofrem por problemas que nem existem ainda. Por trás do controle, há um caos mental constante.</p>
+## 💧 Água — Os Emocionais e Intuitivos
 
-    <h3>♑ Capricórnio (22/12 a 19/01)</h3>
-    <img src="https://picsum.photos/id/65/200/200" alt="Capricórnio" class="signo-img">
-    <p><strong>Amor:</strong> Reservado no início, mas constrói relações duradouras.</p>
-    <p><strong>Trabalho:</strong> O mais focado, ambicioso, disciplinado e persistente.</p>
-    <p><strong>Dinheiro:</strong> Mestre das finanças, focado em acumular patrimônio sólido.</p>
-    <p><strong>Saúde:</strong> Ossos e articulações fortes; precisa aprender a relaxar.</p>
-    <p class="segredo"><strong>🔮 O Segredo Oculto:</strong> Capricórnio nasce "velho" e rejuvenesce com a idade. Quando finalmente alcançam a estabilidade financeira e profissional que tanto buscam, eles se tornam as pessoas mais festeiras e divertidas do grupo.</p>
+### ♋ Câncer (21/06 a 22/07)
+- **Amor:** Romântico, protetor e busca criar uma família.
+- **Trabalho:** Intuitivo, acolhedor e excelente em gestão de equipes.
+- **Dinheiro:** Guarda para o futuro e para proteger a família.
+- **Saúde:** Emocional afeta o estômago; precisa de paz espiritual.
+- 🔮 **O Segredo Oculto:** Câncer perdoa, mas tem uma memória fotográfica para a dor. Eles guardam mágoas de anos atrás e usam o sarcasmo ou o silêncio gelado como uma arma de defesa altamente destrutiva.
 
-    <!-- ELEMENTO AR -->
-    <h2 class="ar">💨 Ar: Os Comunicativos e Intelectuais</h2>
+### ♏ Escorpião (23/10 a 21/11)
+- **Amor:** Intensidade máxima, magnetismo e lealdade absoluta.
+- **Trabalho:** Estrategista, focado e resolve problemas complexos facilmente.
+- **Dinheiro:** Controla bem os investimentos e é muito ambicioso.
+- **Saúde:** Grande poder de regeneração; atrai crises de estresse.
+- 🔮 **O Segredo Oculto:** Embora tenham fama de vingativos, o maior desejo de Escorpião é a paz. Eles testam as pessoas ao extremo não por maldade, mas porque têm um pavor quase paralisante de serem traídos.
 
-    <h3>♊ Gêmeos (21/05 a 20/06)</h3>
-    <img src="https://picsum.photos/id/1011/200/200" alt="Gêmeos" class="signo-img">
-    <p><strong>Amor:</strong> Precisa de diálogo, mente aberta e zero rotina.</p>
-    <p><strong>Trabalho:</strong> Multitarefa, ótimo vendedor e mestre na comunicação.</p>
-    <p><strong>Dinheiro:</strong> Desapegado, gasta com cursos, livros e viagens.</p>
-    <p><strong>Saúde:</strong> Mente acelerada; precisa de hobbies que acalmem.</p>
-    <p class="segredo"><strong>🔮 O Segredo Oculto:</strong> A famosa "dupla personalidade" de Gêmeos é, na verdade, uma armadura. Eles usam o humor e a conversa fiada para esconder quando estão profundamente tristes ou magoados, pois detestam parecer vulneráveis.</p>
-
-    <h3>♎ Libra (23/09 a 22/10)</h3>
-    <img src="https://picsum.photos/id/1081/200/200" alt="Libra" class="signo-img">
-    <p><strong>Amor:</strong> Parceiro ideal, evita brigas e busca a harmonia.</p>
-    <p><strong>Trabalho:</strong> Ótimo mediador, diplomático e trabalha bem em equipe.</p>
-    <p><strong>Dinheiro:</strong> Gasta com estética, beleza e experiências sociais.</p>
-    <p><strong>Saúde:</strong> Precisa de equilíbrio mental; bom com dança e yoga.</p>
-    <p class="segredo"><strong>🔮 O Segredo Oculto:</strong> Para evitar conflitos, Libra engole tanto sapo que acumula uma agressividade passiva perigosa. Quando eles finalmente cansam de ser bonzinhos, cortam pessoas da vida de forma fria e definitiva.</p>
-
-    <h3>♒ Aquário (20/01 a 18/02)</h3>
-    <img src="https://picsum.photos/id/1019/200/200" alt="Aquário" class="signo-img">
-    <p><strong>Amor:</strong> Amizade vem antes do amor; odeia cobranças.</p>
-    <p><strong>Trabalho:</strong> Inovador, tecnológico e focado em causas coletivas.</p>
-    <p><strong>Dinheiro:</strong> Desapegado do dinheiro, mas investe em ideias inovadoras.</p>
-    <p><strong>Saúde:</strong> Circulação sensível; beneficia-se de exercícios modernos.</p>
-    <p class="segredo"><strong>🔮 O Segredo Oculto:</strong> Taxados de "frios" e "sem coração", os aquarianos sentem tudo com muita intensidade. Eles apenas usam a racionalidade para processar as emoções, pois têm medo de perder a independência se forem dominados pelo sentimento.</p>
-
-    <!-- ELEMENTO ÁGUA -->
-    <h2 class="agua">💧 Água: Os Emocionais e Intuitivos</h2>
-
-    <h3>♋ Câncer (21/06 a 22/07)</h3>
-    <img src="https://picsum.photos/id/1023/200/200" alt="Câncer" class="signo-img">
-    <p><strong>Amor:</strong> Romântico, protetor e busca criar uma família.</p>
-    <p><strong>Trabalho:</strong> Intuitivo, acolhedor e excelente em gestão de equipes.</p>
-    <p><strong>Dinheiro:</strong> Guarda para o futuro e para proteger a família.</p>
-    <p><strong>Saúde:</strong> Emocional afeta o estômago; precisa de paz espiritual.</p>
-    <p class="segredo"><strong>🔮 O Segredo Oculto:</strong> Câncer perdoa, mas tem uma memória fotográfica para a dor. Eles guardam mágoas de anos atrás e usam o sarcasmo ou o silêncio gelado como uma arma de defesa altamente destrutiva.</p>
-
-    <h3>♏ Escorpião (23/10 a 21/11)</h3>
-    <img src="https://picsum.photos/id/1039/200/200" alt="Escorpião" class="signo-img">
-    <p><strong>Amor:</strong> Intensidade máxima, magnetismo e lealdade absoluta.</p>
-    <p><strong>Trabalho:</strong> Estrategista, focado e resolve problemas complexos facilmente.</p>
-    <p><strong>Dinheiro:</strong> Controla bem os investimentos e é muito ambicioso.</p>
-    <p><strong>Saúde:</strong> Grande poder de regeneração; atrai crises de estresse.</p>
-    <p class="segredo"><strong>🔮 O Segredo Oculto:</strong> Embora tenham fama de vingativos, o maior desejo de Escorpião é a paz. Eles testam as pessoas ao extremo não por maldade, mas porque têm um pavor quase paralisante de serem traídos.</p>
-
-    <h3>♓ Peixes (19/02 a 20/03)</h3>
-    <img src="https://picsum.photos/id/1040/200/200" alt="Peixes" class="signo-img">
-    <p><strong>Amor:</strong> Sonhador, entrega-se totalmente e é muito romântico.</p>
-    <p><strong>Trabalho:</strong> Criativo, intuitivo e rende mais em ambientes humanitários.</p>
-    <p><strong>Dinheiro:</strong> Generoso demais, às vezes se desorganiza nas contas.</p>
-    <p><strong>Saúde:</strong> Absorve energia alheia; precisa de meditação e água.</p>
-    <p class="segredo"><strong>🔮 O Segredo Oculto:</strong> Peixes tem um radar espiritual e psicológico fortíssimo. Eles fingem que são bobos ou distraídos apenas para observar o comportamento alheio e saber exatamente em quem podem ou não confiar.</p>
-
-</body>
-</html>
+### ♓ Peixes (19/02 a 20/03)
+- **Amor:** Sonhador, entrega-se totalmente e é muito romântico.
+- **Trabalho:** Criativo, intuitivo e rende mais em ambientes humanitários.
+- **Dinheiro:** Generoso demais, às vezes se desorganiza nas contas.
+- **Saúde:** Absorve energia alheia; precisa de meditação e água.
+- 🔮 **O Segredo Oculto:** Peixes tem um radar espiritual e psicológico fortíssimo. Eles fingem que são bobos ou distraídos apenas para observar o comportamento alheio e saber exatamente em quem podem ou não confiar.
